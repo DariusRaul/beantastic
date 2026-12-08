@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beantastic — Coffee Caravan</title>
+  <meta name="description" content="Beantastic is a coffee caravan serving specialty coffee and fresh pastries around town. Find us at our weekly stops or book us for your event.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="media/logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#" class="logo">
+        <img src="media/logo.png" alt="" class="logo-img"> Beantastic
+      </a>
+
+      <!-- Mobile menu toggle (pure CSS, no JS) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu">
+        <span></span>
+      </label>
+
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Find us</a>
+        <a href="#events" class="btn btn-small">Book the caravan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Coffee caravan · On the road since 2026</p>
+          <h1>Great coffee,<br><em>parked</em> near you.</h1>
+          <p class="lead">
+            Beantastic is a little caravan with a big espresso machine. We roll
+            into markets, parks and festivals with specialty coffee and fresh
+            pastries. Follow the caravan and find us this week.
+          </p>
+          <div class="hero-actions">
+            <a href="#visit" class="btn">Where are we today?</a>
+            <a href="#menu" class="btn btn-ghost">See the menu</a>
+          </div>
+        </div>
+
+        <!-- Replace .ph blocks with <img src="..." alt="..."> -->
+        <div class="hero-visual">
+          <div class="ph ph-hero" role="img" aria-label="The Beantastic coffee caravan"></div>
+          <div class="hero-badge">
+            <strong>4.9</strong>
+            <span>Fresh coffee<br>on wheels</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STRIP ============ -->
+    <section class="strip">
+      <div class="container strip-inner">
+        <span>Specialty coffee</span><span>•</span>
+        <span>Oat &amp; almond milk</span><span>•</span>
+        <span>Fresh pastries</span><span>•</span>
+        <span>Events &amp; weddings</span><span>•</span>
+        <span>Dog friendly</span>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="ph ph-about" role="img" aria-label="Barista serving coffee from the caravan window"></div>
+        <div>
+          <p class="eyebrow">Our story</p>
+          <h2>A small caravan with a big love for coffee.</h2>
+          <p>
+            We turned a vintage caravan into a tiny coffee bar on wheels, so
+            we can bring good coffee to wherever people gather: the Saturday
+            market, the park, the beach or your backyard party.
+          </p>
+          <p>
+            Every cup is made with freshly roasted beans and pulled to order
+            through the caravan window. No walls, just coffee and good company.
+          </p>
+          <div class="stats">
+            <div><strong>1</strong><span>Caravan</span></div>
+            <div><strong>5+</strong><span>Weekly stops</span></div>
+            <div><strong>07:00</strong><span>Window opens</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section id="menu" class="section section-dark">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">The menu</p>
+          <h2>Served from the window.</h2>
+        </div>
+
+        <div class="menu-grid">
+          <div class="menu-col">
+            <h3>Espresso</h3>
+            <ul class="menu-list">
+              <li><span>Espresso</span><i></i><b>9 lei</b></li>
+              <li><span>Flat white</span><i></i><b>14 lei</b></li>
+              <li><span>Cappuccino</span><i></i><b>13 lei</b></li>
+              <li><span>Caffè latte</span><i></i><b>14 lei</b></li>
+              <li><span>Mocha</span><i></i><b>16 lei</b></li>
+            </ul>
+          </div>
+
+          <div class="menu-col">
+            <h3>Cold &amp; more</h3>
+            <ul class="menu-list">
+              <li><span>Iced latte</span><i></i><b>15 lei</b></li>
+              <li><span>Cold brew</span><i></i><b>15 lei</b></li>
+              <li><span>Batch filter</span><i></i><b>10 lei</b></li>
+              <li><span>Matcha latte</span><i></i><b>16 lei</b></li>
+              <li><span>Hot chocolate</span><i></i><b>13 lei</b></li>
+            </ul>
+          </div>
+
+          <div class="menu-col">
+            <h3>Grab &amp; go</h3>
+            <ul class="menu-list">
+              <li><span>Butter croissant</span><i></i><b>9 lei</b></li>
+              <li><span>Cardamom bun</span><i></i><b>11 lei</b></li>
+              <li><span>Banana bread</span><i></i><b>10 lei</b></li>
+              <li><span>Cookie of the day</span><i></i><b>7 lei</b></li>
+              <li><span>Bag of beans (250 g)</span><i></i><b>45 lei</b></li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="menu-note">Prices are placeholders — edit them in index.html.</p>
+      </div>
+    </section>
+
+    <!-- ============ FEATURE CARDS ============ -->
+    <section id="events" class="section">
+      <div class="container cards">
+        <article class="card">
+          <div class="card-icon">🚐</div>
+          <h3>Book the caravan</h3>
+          <p>Weddings, festivals, office mornings or birthdays: we park, set up and serve your guests.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">📍</div>
+          <h3>Follow the route</h3>
+          <p>We post our stops every week on Instagram, so you always know where to find us.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">☕</div>
+          <h3>Beans to go</h3>
+          <p>Take home a bag of whatever we're pouring this week, ground to order.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section id="gallery" class="section section-tint">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Life on the road</p>
+          <h2>Wherever we park, it smells like coffee.</h2>
+        </div>
+        <div class="gallery">
+          <div class="ph g1" role="img" aria-label="Gallery photo 1"></div>
+          <div class="ph g2" role="img" aria-label="Gallery photo 2"></div>
+          <div class="ph g3" role="img" aria-label="Gallery photo 3"></div>
+          <div class="ph g4" role="img" aria-label="Gallery photo 4"></div>
+          <div class="ph g5" role="img" aria-label="Gallery photo 5"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VISIT ============ -->
+    <section id="visit" class="section">
+      <div class="container visit-grid">
+        <div>
+          <p class="eyebrow">Find the caravan</p>
+          <h2>This week's stops.</h2>
+
+          <div class="info-block">
+            <h4>Weekly route</h4>
+            <table class="hours">
+              <tr><td>Mon – Wed</td><td>City Park, main gate</td><td>07:00 – 13:00</td></tr>
+              <tr><td>Thu – Fri</td><td>Business district plaza</td><td>07:00 – 14:00</td></tr>
+              <tr><td>Saturday</td><td>Farmers' market</td><td>08:00 – 15:00</td></tr>
+              <tr><td>Sunday</td><td>Riverside promenade</td><td>09:00 – 16:00</td></tr>
+            </table>
+          </div>
+
+          <div class="info-block">
+            <h4>Route changes</h4>
+            <p>Weather or a private event can change our plans. Check our Instagram for today's spot.</p>
+          </div>
+
+          <div class="info-block">
+            <h4>Bookings &amp; contact</h4>
+            <p>
+              <a href="tel:+40000000000">+40 000 000 000</a><br>
+              <a href="mailto:hello@example.com">hello@example.com</a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Replace with a Google Maps <iframe> embed -->
+        <div class="map ph" role="img" aria-label="Map of caravan stops">
+          <span>Map of our stops goes here</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="newsletter">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>Know where we'll park next.</h2>
+          <p>Our weekly route, new beans and the occasional free coffee. No spam.</p>
+        </div>
+        <form class="signup" action="#" method="post">
+          <input type="email" placeholder="you@email.com" aria-label="Email address" required>
+          <button type="submit" class="btn">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo"><img src="media/logo.png" alt="" class="logo-img"> Beantastic</a>
+        <p>Specialty coffee on wheels.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Facebook</a>
+      </div>
+      <p class="copyright">© 2026 Beantastic. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
