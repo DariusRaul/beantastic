@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Beantastic — Coffee Caravan</title>
-  <meta name="description" content="Beantastic is a coffee caravan serving specialty coffee and fresh pastries at Str. Moscovei nr. 1-3, Oradea. Open Monday to Friday, 07:00–16:00.">
+  <title data-i18n="meta.title">Beantastic — Coffee Caravan</title>
+  <meta name="description" data-i18n-attr="content:meta.desc" content="Beantastic is a coffee caravan serving specialty coffee and fresh pastries at Str. Moscovei nr. 1-3, Oradea. Open Monday to Friday, 07:00–16:00.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -20,19 +20,25 @@
         <img src="media/logo.png" alt="" class="logo-img"> Beantastic
       </a>
 
-      <!-- Mobile menu toggle (pure CSS, no JS) -->
+      <!-- Mobile menu toggle (pure CSS) -->
       <input type="checkbox" id="nav-toggle" class="nav-toggle">
-      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu" data-i18n-attr="aria-label:nav.open">
         <span></span>
       </label>
 
       <nav class="nav-links">
-        <a href="#about">About</a>
-        <a href="#menu">Menu</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#visit">Find us</a>
-        <a href="#events" class="btn btn-small">Book the caravan</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#menu" data-i18n="nav.menu">Menu</a>
+        <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+        <a href="#visit" data-i18n="nav.visit">Find us</a>
+        <a href="#events" class="btn btn-small" data-i18n="nav.book">Book the caravan</a>
       </nav>
+
+      <!-- Language switch: the Romanian text lives in lang.js -->
+      <div class="lang-switch" role="group" aria-label="Language / Limbă">
+        <button type="button" data-lang="ro" lang="ro">RO</button>
+        <button type="button" data-lang="en" lang="en">EN</button>
+      </div>
     </div>
   </header>
 
@@ -42,25 +48,25 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-text">
-          <p class="eyebrow">Coffee caravan · Oradea</p>
-          <h1>Great coffee,<br><em>parked</em> near you.</h1>
-          <p class="lead">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Coffee caravan · Oradea</p>
+          <h1 data-i18n="hero.title">Great coffee,<br><em>parked</em> near you.</h1>
+          <p class="lead" data-i18n="hero.lead">
             Beantastic is a little caravan with a big espresso machine, parked on
             Str. Moscovei in Oradea. Stop by on your way to work for specialty
             coffee and fresh pastries, Monday to Friday from 7 to 4.
           </p>
           <div class="hero-actions">
-            <a href="#visit" class="btn">Find us</a>
-            <a href="#menu" class="btn btn-ghost">See the menu</a>
+            <a href="#visit" class="btn" data-i18n="hero.find">Find us</a>
+            <a href="#menu" class="btn btn-ghost" data-i18n="hero.menu">See the menu</a>
           </div>
         </div>
 
         <!-- Replace .ph blocks with <img src="..." alt="..."> -->
         <div class="hero-visual">
-          <div class="ph ph-hero" role="img" aria-label="The Beantastic coffee caravan"></div>
+          <div class="ph ph-hero" role="img" aria-label="The Beantastic coffee caravan" data-i18n-attr="aria-label:alt.hero"></div>
           <div class="hero-badge">
             <strong>4.9</strong>
-            <span>Fresh coffee<br>on wheels</span>
+            <span data-i18n="hero.badge">Fresh coffee<br>on wheels</span>
           </div>
         </div>
       </div>
@@ -69,34 +75,34 @@
     <!-- ============ STRIP ============ -->
     <section class="strip">
       <div class="container strip-inner">
-        <span>Specialty coffee</span><span>•</span>
-        <span>Oat &amp; almond milk</span><span>•</span>
-        <span>Fresh pastries</span><span>•</span>
-        <span>Events &amp; weddings</span><span>•</span>
-        <span>Dog friendly</span>
+        <span data-i18n="strip.1">Specialty coffee</span><span>•</span>
+        <span data-i18n="strip.2">Oat &amp; almond milk</span><span>•</span>
+        <span data-i18n="strip.3">Fresh pastries</span><span>•</span>
+        <span data-i18n="strip.4">Events &amp; weddings</span><span>•</span>
+        <span data-i18n="strip.5">Dog friendly</span>
       </div>
     </section>
 
     <!-- ============ ABOUT ============ -->
     <section id="about" class="section">
       <div class="container about-grid">
-        <div class="ph ph-about" role="img" aria-label="Barista serving coffee from the caravan window"></div>
+        <div class="ph ph-about" role="img" aria-label="Barista serving coffee from the caravan window" data-i18n-attr="aria-label:alt.about"></div>
         <div>
-          <p class="eyebrow">Our story</p>
-          <h2>A small caravan with a big love for coffee.</h2>
-          <p>
+          <p class="eyebrow" data-i18n="about.eyebrow">Our story</p>
+          <h2 data-i18n="about.title">A small caravan with a big love for coffee.</h2>
+          <p data-i18n="about.p1">
             We turned a vintage caravan into a tiny coffee bar on wheels and
             parked it on Str. Moscovei in Oradea. And when you're planning an
             event, the caravan can come to you.
           </p>
-          <p>
+          <p data-i18n="about.p2">
             Every cup is made with freshly roasted beans and pulled to order
             through the caravan window. No walls, just coffee and good company.
           </p>
           <div class="stats">
-            <div><strong>1</strong><span>Caravan</span></div>
-            <div><strong>Mon–Fri</strong><span>Open weekdays</span></div>
-            <div><strong>07:00</strong><span>Window opens</span></div>
+            <div><strong>1</strong><span data-i18n="about.stat1">Caravan</span></div>
+            <div><strong data-i18n="about.stat2n">Mon–Fri</strong><span data-i18n="about.stat2">Open weekdays</span></div>
+            <div><strong>07:00</strong><span data-i18n="about.stat3">Window opens</span></div>
           </div>
         </div>
       </div>
@@ -106,8 +112,8 @@
     <section id="menu" class="section section-dark">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">The menu</p>
-          <h2>Served from the window.</h2>
+          <p class="eyebrow" data-i18n="menu.eyebrow">The menu</p>
+          <h2 data-i18n="menu.title">Served from the window.</h2>
         </div>
 
         <div class="menu-grid">
@@ -123,29 +129,29 @@
           </div>
 
           <div class="menu-col">
-            <h3>Cold &amp; more</h3>
+            <h3 data-i18n="menu.cold">Cold &amp; more</h3>
             <ul class="menu-list">
-              <li><span>Iced latte</span><i></i><b>15 lei</b></li>
+              <li><span data-i18n="menu.iced">Iced latte</span><i></i><b>15 lei</b></li>
               <li><span>Cold brew</span><i></i><b>15 lei</b></li>
-              <li><span>Batch filter</span><i></i><b>10 lei</b></li>
+              <li><span data-i18n="menu.filter">Batch filter</span><i></i><b>10 lei</b></li>
               <li><span>Matcha latte</span><i></i><b>16 lei</b></li>
-              <li><span>Hot chocolate</span><i></i><b>13 lei</b></li>
+              <li><span data-i18n="menu.choc">Hot chocolate</span><i></i><b>13 lei</b></li>
             </ul>
           </div>
 
           <div class="menu-col">
-            <h3>Grab &amp; go</h3>
+            <h3 data-i18n="menu.grab">Grab &amp; go</h3>
             <ul class="menu-list">
-              <li><span>Butter croissant</span><i></i><b>9 lei</b></li>
-              <li><span>Cardamom bun</span><i></i><b>11 lei</b></li>
-              <li><span>Banana bread</span><i></i><b>10 lei</b></li>
-              <li><span>Cookie of the day</span><i></i><b>7 lei</b></li>
-              <li><span>Bag of beans (250 g)</span><i></i><b>45 lei</b></li>
+              <li><span data-i18n="menu.croissant">Butter croissant</span><i></i><b>9 lei</b></li>
+              <li><span data-i18n="menu.bun">Cardamom bun</span><i></i><b>11 lei</b></li>
+              <li><span data-i18n="menu.banana">Banana bread</span><i></i><b>10 lei</b></li>
+              <li><span data-i18n="menu.cookie">Cookie of the day</span><i></i><b>7 lei</b></li>
+              <li><span data-i18n="menu.beans">Bag of beans (250 g)</span><i></i><b>45 lei</b></li>
             </ul>
           </div>
         </div>
 
-        <p class="menu-note">Prices are placeholders — edit them in index.html.</p>
+        <p class="menu-note" data-i18n="menu.note">Prices are placeholders — edit them in index.html.</p>
       </div>
     </section>
 
@@ -154,18 +160,18 @@
       <div class="container cards">
         <article class="card">
           <div class="card-icon">🚐</div>
-          <h3>Book the caravan</h3>
-          <p>Weddings, festivals, office mornings or birthdays: we park, set up and serve your guests.</p>
+          <h3 data-i18n="card1.title">Book the caravan</h3>
+          <p data-i18n="card1.text">Weddings, festivals, office mornings or birthdays: we park, set up and serve your guests.</p>
         </article>
         <article class="card">
           <div class="card-icon">📍</div>
-          <h3>Coffee on your commute</h3>
-          <p>Find us at Str. Moscovei nr. 1-3, Oradea, every weekday from 07:00 to 16:00.</p>
+          <h3 data-i18n="card2.title">Coffee on your commute</h3>
+          <p data-i18n="card2.text">Find us at Str. Moscovei nr. 1-3, Oradea, every weekday from 07:00 to 16:00.</p>
         </article>
         <article class="card">
           <div class="card-icon">☕</div>
-          <h3>Beans to go</h3>
-          <p>Take home a bag of whatever we're pouring this week, ground to order.</p>
+          <h3 data-i18n="card3.title">Beans to go</h3>
+          <p data-i18n="card3.text">Take home a bag of whatever we're pouring this week, ground to order.</p>
         </article>
       </div>
     </section>
@@ -174,15 +180,15 @@
     <section id="gallery" class="section section-tint">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Life on the road</p>
-          <h2>Fresh coffee from the caravan window.</h2>
+          <p class="eyebrow" data-i18n="gallery.eyebrow">Life on the road</p>
+          <h2 data-i18n="gallery.title">Fresh coffee from the caravan window.</h2>
         </div>
         <div class="gallery">
-          <div class="ph g1" role="img" aria-label="Gallery photo 1"></div>
-          <div class="ph g2" role="img" aria-label="Gallery photo 2"></div>
-          <div class="ph g3" role="img" aria-label="Gallery photo 3"></div>
-          <div class="ph g4" role="img" aria-label="Gallery photo 4"></div>
-          <div class="ph g5" role="img" aria-label="Gallery photo 5"></div>
+          <div class="ph g1" role="img" aria-label="Gallery photo 1" data-i18n-attr="aria-label:alt.g1"></div>
+          <div class="ph g2" role="img" aria-label="Gallery photo 2" data-i18n-attr="aria-label:alt.g2"></div>
+          <div class="ph g3" role="img" aria-label="Gallery photo 3" data-i18n-attr="aria-label:alt.g3"></div>
+          <div class="ph g4" role="img" aria-label="Gallery photo 4" data-i18n-attr="aria-label:alt.g4"></div>
+          <div class="ph g5" role="img" aria-label="Gallery photo 5" data-i18n-attr="aria-label:alt.g5"></div>
         </div>
       </div>
     </section>
@@ -191,25 +197,25 @@
     <section id="visit" class="section">
       <div class="container visit-grid">
         <div>
-          <p class="eyebrow">Find the caravan</p>
-          <h2>Come say hi in Oradea.</h2>
+          <p class="eyebrow" data-i18n="visit.eyebrow">Find the caravan</p>
+          <h2 data-i18n="visit.title">Come say hi in Oradea.</h2>
 
           <div class="info-block">
-            <h4>Address</h4>
+            <h4 data-i18n="visit.address">Address</h4>
             <p>Str. Moscovei nr. 1-3<br>Oradea, Romania</p>
-            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Strada+Moscovei+1-3,+Oradea,+Romania" target="_blank" rel="noopener">Open in Google Maps →</a></p>
+            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Strada+Moscovei+1-3,+Oradea,+Romania" target="_blank" rel="noopener" data-i18n="visit.maps">Open in Google Maps →</a></p>
           </div>
 
           <div class="info-block">
-            <h4>Hours</h4>
+            <h4 data-i18n="visit.hours">Hours</h4>
             <table class="hours">
-              <tr><td>Mon – Fri</td><td>07:00 – 16:00</td></tr>
-              <tr><td>Sat – Sun</td><td>Closed</td></tr>
+              <tr><td data-i18n="visit.weekdays">Mon – Fri</td><td>07:00 – 16:00</td></tr>
+              <tr><td data-i18n="visit.weekend">Sat – Sun</td><td data-i18n="visit.closed">Closed</td></tr>
             </table>
           </div>
 
           <div class="info-block">
-            <h4>Bookings &amp; contact</h4>
+            <h4 data-i18n="visit.contact">Bookings &amp; contact</h4>
             <p>
               <a href="tel:+40000000000">+40 000 000 000</a><br>
               <a href="mailto:hello@example.com">hello@example.com</a>
@@ -218,7 +224,7 @@
         </div>
 
         <iframe class="map"
-          title="Map showing Beantastic at Str. Moscovei nr. 1-3, Oradea"
+          title="Map showing Beantastic at Str. Moscovei nr. 1-3, Oradea" data-i18n-attr="title:alt.map"
           src="https://www.google.com/maps?q=Strada+Moscovei+1-3,+Oradea,+Romania&amp;output=embed"
           loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
@@ -228,12 +234,12 @@
     <section class="newsletter">
       <div class="container newsletter-inner">
         <div>
-          <h2>Get the weekly roast.</h2>
-          <p>New beans, events and the occasional free coffee. No spam.</p>
+          <h2 data-i18n="news.title">Get the weekly roast.</h2>
+          <p data-i18n="news.text">New beans, events and the occasional free coffee. No spam.</p>
         </div>
         <form class="signup" action="#" method="post">
-          <input type="email" placeholder="you@email.com" aria-label="Email address" required>
-          <button type="submit" class="btn">Subscribe</button>
+          <input type="email" placeholder="you@email.com" aria-label="Email address" required data-i18n-attr="aria-label:news.email;placeholder:news.placeholder">
+          <button type="submit" class="btn" data-i18n="news.button">Subscribe</button>
         </form>
       </div>
     </section>
@@ -245,16 +251,17 @@
     <div class="container footer-grid">
       <div>
         <a href="#" class="logo"><img src="media/logo.png" alt="" class="logo-img"> Beantastic</a>
-        <p>Specialty coffee on wheels.</p>
+        <p data-i18n="footer.tagline">Specialty coffee on wheels.</p>
       </div>
       <div class="footer-links">
         <a href="#">Instagram</a>
         <a href="#">TikTok</a>
         <a href="#">Facebook</a>
       </div>
-      <p class="copyright">© 2026 Beantastic. All rights reserved.</p>
+      <p class="copyright" data-i18n="footer.rights">© 2026 Beantastic. All rights reserved.</p>
     </div>
   </footer>
 
+  <script src="lang.js"></script>
 </body>
 </html>
