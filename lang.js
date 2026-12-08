@@ -122,6 +122,7 @@ const RO = {
       });
     });
     document.documentElement.lang = lang;
+    document.querySelectorAll(".lang-switch").forEach(sw => { sw.dataset.active = lang; });
     document.querySelectorAll(".lang-switch button").forEach(btn => {
       btn.setAttribute("aria-pressed", String(btn.dataset.lang === lang));
     });
